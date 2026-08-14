@@ -1,0 +1,45 @@
+
+:root{
+  --black:#0b0907;--ink:#17120e;--paper:#d8c29d;--paper2:#bca27a;
+  --cream:#eee1c3;--red:#8d1e16;--red2:#b22a1e;--brown:#4a3020;
+  --muted:#a99678;--line:rgba(216,194,157,.2);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--cream);font-family:"Roboto Condensed",sans-serif;line-height:1.55;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E")}
+.dust{position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(circle at 75% 20%,rgba(139,50,25,.2),transparent 28%),radial-gradient(circle at 20% 80%,rgba(105,68,36,.18),transparent 32%)}
+.vignette{position:fixed;inset:0;pointer-events:none;z-index:15;box-shadow:inset 0 0 180px 35px rgba(0,0,0,.7)}
+.topbar{position:sticky;top:0;z-index:30;background:rgba(11,9,7,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.navbar,.topbar{min-height:72px}
+.topbar{display:flex;align-items:center;padding:0 max(24px,calc((100vw - 1160px)/2))}
+.brand{font:700 20px Rye,serif;color:var(--cream);text-decoration:none;letter-spacing:1px;margin-right:auto}
+.brand span{color:var(--red2);font:700 13px "Special Elite";border:1px solid var(--red2);padding:7px;margin-right:9px}
+.nav-links{display:flex;gap:24px}.nav-links a{font:700 11px "Roboto Condensed";letter-spacing:1.5px;color:var(--muted);text-decoration:none}.nav-links a:hover{color:var(--cream)}
+.menu-btn{display:none;background:none;border:0;color:var(--cream);font-size:23px}
+.hero{min-height:calc(100vh - 72px);max-width:1160px;margin:auto;padding:100px 25px 60px;position:relative;display:flex;align-items:center}
+.hero-inner{max-width:800px}.kicker{font:12px "Special Elite";color:var(--red2);letter-spacing:3px}
+.hero h1{font:700 clamp(52px,8vw,105px) Rye,serif;line-height:.9;letter-spacing:2px;margin:22px 0;color:var(--cream);text-shadow:4px 4px 0 rgba(0,0,0,.5)}
+.hero h1 span{font-size:.62em;color:var(--paper2);letter-spacing:3px}
+.rule{height:2px;width:100%;max-width:680px;background:linear-gradient(90deg,var(--red2),transparent);margin:30px 0}
+.subtitle{font:700 12px "Roboto Condensed";letter-spacing:3px;color:var(--paper2)}
+.intro{max-width:650px;color:var(--muted);font-size:17px;margin-top:16px}
+.hero-buttons{display:flex;gap:12px;margin-top:30px}.btn{display:inline-block;text-decoration:none;padding:13px 21px;font-weight:700;letter-spacing:1.5px;font-size:11px}.wanted{background:var(--red);color:#fff;border:1px solid #c15b45;box-shadow:inset 0 0 20px rgba(0,0,0,.2)}.wanted:hover{background:var(--red2)}.ghost{border:1px solid var(--line);color:var(--cream)}.ghost:hover{border-color:var(--paper2)}
+.wanted-stamp{position:absolute;right:5%;top:24%;border:4px double var(--red2);color:var(--red2);padding:18px 20px;text-align:center;font:24px Rye;transform:rotate(8deg);opacity:.7}.wanted-stamp small{font:10px "Special Elite";letter-spacing:2px}
+.scroll-mark{position:absolute;bottom:35px;right:25px;color:#6f5c44;font:10px "Special Elite";letter-spacing:2px}
+.section{max-width:1160px;margin:auto;padding:110px 25px;border-top:1px solid var(--line)}
+.section-heading{display:flex;align-items:center;gap:22px;margin-bottom:42px}.section-heading span{font:14px "Special Elite";color:var(--red2)}.section-heading h2{font:42px Rye;color:var(--cream);letter-spacing:1px}.section-heading em,.contact em{font-style:normal;color:var(--red2)}
+.paper-card{background:linear-gradient(135deg,#d8c29d,#bba37b);color:#251b13;padding:45px;display:grid;grid-template-columns:75px 1fr;gap:15px;max-width:900px;box-shadow:8px 8px 0 #28170f;position:relative}.paper-card:before{content:"PERSONAL NOTES";position:absolute;right:20px;top:15px;font:9px "Special Elite";opacity:.45;letter-spacing:2px}.paper-card p{font-family:"Special Elite";font-size:15px;margin-bottom:13px}.dropcap{font:70px Rye!important;color:var(--red2)!important;line-height:.8}
+.skills-board{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.skill{min-height:145px;padding:20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.015);transition:.2s}.skill:hover{background:rgba(141,30,22,.13);transform:translateY(-3px)}.skill b{display:block;font:10px "Special Elite";color:var(--red2);margin-bottom:27px}.skill strong{display:block;font:22px Rye}.skill small{color:var(--muted);font-size:9px;letter-spacing:1.5px}
+.wanted-card{max-width:850px;background:var(--paper);color:#24170f;padding:42px;position:relative;box-shadow:10px 10px 0 #2a180f;transform:rotate(-.4deg)}.wanted-top{display:flex;justify-content:space-between;font:10px "Special Elite";color:#5d4934;letter-spacing:2px}.wanted-card h3{font:50px Rye;margin-top:20px;color:#2c1b10}.wanted-card h4{font:18px "Special Elite";color:var(--red2);margin:2px 0 18px}.divider{height:1px;background:#806c51;margin-bottom:18px}.wanted-card p{font-family:"Special Elite";font-size:14px;max-width:650px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}.tags span{font:9px "Roboto Condensed";letter-spacing:1px;border:1px solid currentColor;padding:5px 8px}.seal{position:absolute;right:45px;top:70px;border:3px double var(--red2);border-radius:50%;width:92px;height:92px;display:grid;place-items:center;text-align:center;color:var(--red2);font:30px Rye;transform:rotate(10deg)}.seal small{font:7px "Special Elite";display:block;line-height:1.1}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.project{border:1px solid var(--line);background:rgba(25,17,12,.8);padding:28px;min-height:275px;position:relative;transition:.25s}.project:hover{border-color:var(--red2);transform:translateY(-4px)}.project.featured{background:linear-gradient(135deg,rgba(141,30,22,.22),rgba(25,17,12,.9))}.project-top{display:flex;justify-content:space-between;color:#806c51;font:10px "Special Elite";letter-spacing:2px}.project h3{font:29px Rye;margin:25px 0 10px}.project p{color:var(--muted);font-size:14px;max-width:520px}.project a{display:inline-block;color:var(--red2);font:11px "Special Elite";text-decoration:none;margin-top:22px;letter-spacing:1px}
+.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.certificate{display:flex;align-items:center;gap:18px;padding:22px;background:rgba(25,17,12,.75);border:1px solid var(--line)}.certificate>span{font-size:26px;color:var(--red2)}.certificate strong,.certificate small{display:block}.certificate strong{font:15px Rye}.certificate small{color:var(--muted);font-size:11px;margin-top:3px}
+.contact{text-align:center;min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center}.contact h2{font:clamp(48px,8vw,95px) Rye;line-height:.95;margin:20px 0}.contact>p:not(.kicker){color:var(--muted);margin-bottom:28px}.contact-line{display:flex;gap:25px;margin-top:35px;color:#79664d;font:10px "Special Elite";letter-spacing:1.5px}
+footer{border-top:1px solid var(--line);max-width:1160px;margin:auto;padding:25px;color:#6f5c44;font:9px "Special Elite";display:flex;justify-content:space-between;letter-spacing:1px}
+.reveal{opacity:0;transform:translateY(25px);transition:.7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.nav-links{display:none}.nav-links.open{display:flex;position:absolute;left:0;right:0;top:72px;background:#0b0907;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.menu-btn{display:block}.wanted-stamp{right:20px;top:12%;transform:scale(.7) rotate(8deg)}.hero{padding-top:140px}.skills-board{grid-template-columns:repeat(2,1fr)}.project-grid,.cert-grid{grid-template-columns:1fr}.seal{display:none}}
+@media(max-width:560px){.topbar{padding:0 18px}.brand{font-size:16px}.hero{padding:100px 18px 70px}.hero h1{font-size:50px}.wanted-stamp{display:none}.section{padding:80px 18px}.section-heading h2{font-size:32px}.paper-card{grid-template-columns:1fr;padding:28px}.dropcap{display:none}.skill{min-height:125px}.skill strong{font-size:18px}.wanted-card{padding:28px}.wanted-card h3{font-size:38px}.contact-line{flex-direction:column;gap:9px}}
+
+
+/* Final layout safety */
+html, body { max-width: 100%; overflow-x: hidden; }
